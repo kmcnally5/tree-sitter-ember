@@ -1,0 +1,10 @@
+{
+  "name": "tree-sitter-ember",
+  "version": "0.1.0",
+  "description": "Minimal tree-sitter grammar for the Ember language (syntax highlighting in Zed and other tree-sitter editors).",
+  "main": "bindings/node",
+  "private": true,
+  "devDependencies": {
+    "tree-sitter-cli": "^0.24.0"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "grammars": [
+    {
+      "name": "ember",
+      "camelcase": "Ember",
+      "scope": "source.ember",
+      "path": ".",
+      "file-types": [
+        "em"
+      ],
+      "highlights": [
+        "../languages/ember/highlights.scm"
+      ]
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "Minimal tree-sitter grammar for the Ember language (syntax highlighting in Zed and other tree-sitter editors).",
+    "links": {
+      "repository": "https://github.com/kmcnally5/tree-sitter-ember"
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": true,
+    "node": true,
+    "python": true,
+    "rust": true,
+    "swift": true
+  }
+}
